@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Journal — Veloura Coffee</title>
+    <style>
+        body {
+            background-color: #f0ebe3; 
+            color: #3d1f10; 
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .article-card {
+            background: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .article-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .article-card h3 {
+            margin: 15px 0;
+        }
+
+        .btn {
+            background-color: #7a4528;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .newsletter {
+            background-color: #3d1f10;
+            color: white;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 5px;
+            border: none;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Journal</h1>
+        <p>اكتشف عالم القهوة وفن التحضير</p>
+    </header>
+
+    <div class="container">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="Coffee">
+            <h3>فن الـ Pour-Over</h3>
+            <p>اتعلم إزاي تعمل كوباية قهوة مثالية بالتقطير في البيت بكل سهولة.</p>
+            <button class="btn" onclick="readMore()">اقرأ المقال</button>
+        </div>
+    </div>
+
+    <section class="newsletter">
+        <h3>اشترك في مجلتنا</h3>
+        <p>يوصلك أحدث أخبارنا وعروضنا على إيميلك</p>
+        <input type="email" id="emailInput" placeholder="اكتب إيميلك هنا">
+        <button class="btn" onclick="subscribe()">اشتراك</button>
+    </section>
+
+    <script>
+        function readMore() {
+            alert("قريباً.. سيتم فتح المقال كاملاً!");
+        }
+
+        function subscribe() {
+            var email = document.getElementById("emailInput").value;
+            
+            if (email === "") {
+                alert("من فضلك اكتب الإيميل الأول");
+            } else {
+                alert("شكراً لك! تم تسجيل الإيميل: " + email);
+            }
+        }
+    </script>
+
+</body>
+</html>
